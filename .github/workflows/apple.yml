@@ -109,10 +109,10 @@ jobs:
           path: ${{ runner.temp }}/telefonla
           retention-days: 14
 
-iphone:
-  name: iPhone uygulaması (saat gömülü)
-  runs-on: macos-15-intel
-  timeout-minutes: 60
+  iphone:
+    name: iPhone uygulaması (saat gömülü)
+    runs-on: macos-15-intel
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
